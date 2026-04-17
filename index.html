@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bar Araujo | Estoque de Bebidas</title>
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20260417-8">
+</head>
+<body>
+  <section class="login-shell" id="login-shell">
+    <div class="login-card">
+      <div class="login-copy">
+        <span class="login-badge">BA</span>
+        <p class="eyebrow">Controle de bebidas</p>
+        <h1>Estoque de Bebidas Bar Araujo</h1>
+        <p>Administradores controlam todo o sistema. Usuarios entram apenas para registrar entrada de bebidas.</p>
+      </div>
+
+      <form class="login-form" id="login-form">
+        <label>
+          Usuario
+          <input name="username" autocomplete="username" placeholder="Digite o usuario" required>
+        </label>
+        <label>
+          Senha
+          <input name="password" type="password" autocomplete="current-password" placeholder="Digite a senha" required>
+        </label>
+        <button class="primary-btn" type="submit">Entrar</button>
+        <p class="helper-text">Use um acesso cadastrado pelo administrador para entrar no sistema.</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="app-shell is-hidden" id="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-badge">BA</span>
+        <div>
+          <strong>Bar Araujo</strong>
+          <p>Estoque de bebidas</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <button class="nav-link active" type="button" data-view="dashboard">Dashboard</button>
+        <button class="nav-link" type="button" data-view="beverages">Cadastro de bebidas</button>
+        <button class="nav-link" type="button" data-view="movements">Movimentacoes</button>
+        <button class="nav-link" type="button" data-view="imports">Totalizacoes</button>
+        <button class="nav-link" type="button" data-view="accesses">Acessos</button>
+      </nav>
+
+      <div class="sidebar-note">
+        <strong id="storage-mode-title">MVP local</strong>
+        <p id="storage-mode-description">Os dados ficam no navegador e sincronizam com o Firebase quando estiver disponivel.</p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Sistema web</p>
+          <h1 id="view-title">Dashboard</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="status-pill" id="sync-status-pill">Modo local</span>
+          <span class="user-pill" id="auth-user-pill">Administrador</span>
+          <button class="ghost-btn topbar-logout" id="logout-button" type="button">Sair</button>
+        </div>
+      </header>
+
+      <section class="view is-active" id="view-dashboard" data-view="dashboard">
+        <div id="dashboard-root"></div>
+      </section>
+
+      <section class="view" id="view-beverages" data-view="beverages">
+        <div id="beverages-root"></div>
+      </section>
+
+      <section class="view" id="view-movements" data-view="movements">
+        <div id="movements-root"></div>
+      </section>
+
+      <section class="view" id="view-imports" data-view="imports">
+        <div id="imports-root"></div>
+      </section>
+
+      <section class="view" id="view-accesses" data-view="accesses">
+        <div id="accesses-root"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <script defer src="./assets/js/config.js?v=20260417-8"></script>
+  <script defer src="./assets/js/utils.js?v=20260417-8"></script>
+  <script defer src="./assets/js/mock-data.js?v=20260417-8"></script>
+  <script defer src="./assets/js/firebase-config.js?v=20260417-8"></script>
+  <script defer src="./assets/js/firebase-service.js?v=20260417-8"></script>
+  <script defer src="./assets/js/storage.js?v=20260417-8"></script>
+  <script defer src="./assets/js/report-parser.js?v=20260417-8"></script>
+  <script defer src="./assets/js/business.js?v=20260417-8"></script>
+  <script defer src="./assets/js/ui.js?v=20260417-8"></script>
+  <script defer src="./assets/js/app.js?v=20260417-8"></script>
+</body>
+</html>
